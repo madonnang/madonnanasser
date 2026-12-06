@@ -1,0 +1,1 @@
+Upload index.html, style.css, project-1.html through project-6.html and the assets folder to the root of a public GitHub repository. Settings > Pages > Deploy from a branch > main > / (root) > Save. Add portrait.jpg to assets when ready. Review all client images and metrics for permission before public publishing. CV and missing evidence remain placeholders.
