@@ -23,3 +23,77 @@ body{font-family:Manrope,Arial,sans-serif}h1{font-size:clamp(44px,6.5vw,88px);le
 
 /* Match existing inline metric accent colours to the new palette. */
 [style*="color:#D0FA36"], [style*="color: #D0FA36"] { color: #edb7d2 !important; }
+/* NEW PLUM AND ROSE COLOUR THEME */
+
+body {
+  background: radial-gradient(
+    ellipse at top right,
+    #50304F 0%,
+    transparent 45%
+  ), #24162E;
+  color: #FAF1F6;
+}
+
+a, h3, .tag, .role,
+.dropdown-menu a {
+  color: #EDB7D2;
+}
+
+.tile, .placeholder, figure,
+.chart, .dropdown-menu {
+  background: #302039;
+  border-color: #69445F;
+}
+
+nav, section {
+  border-color: #69445F;
+}
+
+.button, .tile:hover {
+  border-color: #EDB7D2;
+}
+
+.primary {
+  background: #EDB7D2;
+  color: #24162E;
+}
+
+.portrait {
+  background: linear-gradient(
+    145deg, #50304F, #302039
+  );
+  border-color: #C47FA8;
+  box-shadow: 12px 12px 0 #35203E;
+}
+
+.gallery img {
+  background: #2A1934;
+}
+
+.track {
+  background: #69445F;
+}
+
+.track i {
+  background: #EDB7D2;
+}
+
+.lead, figcaption, small, .muted {
+  color: #E2CDDF;
+}
+
+.site-nav .nav-brand,
+.site-nav > a:not(.nav-brand),
+.nav-dropdown > summary {
+  color: #FAF1F6;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu a:focus-visible {
+  background: #50304F;
+}
+
+a:focus-visible,
+.nav-dropdown > summary:focus-visible {
+  outline-color: #EDB7D2;
+}
