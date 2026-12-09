@@ -6,3 +6,17 @@ body{font-family:Manrope,Arial,sans-serif}h1{font-size:clamp(44px,6.5vw,88px);le
 /* Field-first project introductions */
 .client-label{opacity:.78;font-size:.96rem;margin-top:-.35rem}
 .field-intro{max-width:850px;line-height:1.75;opacity:.9}
+
+/* Final navigation refinement */
+.site-nav{display:flex;align-items:center;gap:clamp(18px,3vw,38px);flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
+.site-nav .nav-brand{font-weight:800;letter-spacing:.035em;color:#F5F4EF;text-decoration:none;margin-right:auto}
+.site-nav>a:not(.nav-brand),.nav-dropdown>summary{color:#F5F4EF;text-decoration:none;font:600 15px/1.4 Manrope,Arial,sans-serif;cursor:pointer;list-style:none}
+.nav-dropdown{position:relative}
+.nav-dropdown>summary::-webkit-details-marker{display:none}
+.nav-dropdown>summary:after{content:"";display:inline-block;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin:0 0 3px 9px;transition:transform .18s}
+.nav-dropdown[open]>summary:after{transform:rotate(225deg);margin-bottom:0}
+.dropdown-menu{position:absolute;top:calc(100% + 14px);left:-14px;z-index:20;min-width:160px;padding:8px;background:#102b36;border:1px solid #31525a;border-radius:12px;box-shadow:0 14px 30px rgba(0,0,0,.28)}
+.dropdown-menu a{display:block;padding:10px 12px;border-radius:8px;color:#D0FA36;text-decoration:none;font-size:14px;font-weight:700;white-space:nowrap}
+.dropdown-menu a:hover,.dropdown-menu a:focus-visible{background:#16414b}
+.site-nav a:focus-visible,.nav-dropdown>summary:focus-visible{outline:2px solid #D0FA36;outline-offset:5px;border-radius:4px}
+@media(max-width:700px){.site-nav{gap:16px}.site-nav .nav-brand{width:100%;margin:0}.dropdown-menu{left:0}}
